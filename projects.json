@@ -1,0 +1,34 @@
+{
+    "data": [
+        {
+            "name": "OglUI",
+            "summary": "GUI library written in C++ with OpenGL",
+            "language": "C++"
+        },
+        {
+            "name": "Wireworld Music",
+            "summary": "WireWorld cellular automaton implementation with an added layer of midi Music.",
+            "language": "C++"
+        },
+        {
+            "name": "WerewolfJam",
+            "summary": "",
+            "language": "C#"
+        },
+        {
+            "name": "CookieJam",
+            "summary": "",
+            "language": "C#"
+        },
+        {
+            "name": "Render Engine",
+            "summary": "Proof of concept of a CLI 2D renderer written in Golang",
+            "language": "Golang"
+        },
+        {
+            "name": "P5.JS Experiments",
+            "summary": "Experimenting with p5js",
+            "language": "JavaScript"
+        }
+    ]
+}
